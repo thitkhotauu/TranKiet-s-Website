@@ -1,0 +1,52 @@
+:root {
+  transition: all 30s ease;
+  background: linear-gradient(to right, #feef6e, #08733b);
+  --text: #000000;
+  --muted: #ffffff;
+  --accent: #ffffff;
+  --accent2: #ffffff;
+  font-family: verdana, sans-serif;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+}
+nav {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+nav a {
+  color: #460800;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+nav a:hover {
+  background: #ad060615;
+  color: rgb(255, 255, 255);
+}
+.container {
+  box-shadow: #977474;
+  max-width: 900px;
+  margin: auto;
+  background: linear-gradient(to right, #feef6e, #08733b);
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(100px);
+}
+
+img {
+  max-width: 50%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+video {
+  width: 50%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
